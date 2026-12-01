@@ -1,0 +1,6 @@
+﻿Cihaz Kumandası Windows 0.3.0
+
+Kurulum sihirbazı SHA-256: 5337B0F815E66B112BCFAAACBE0ED371614E592F95095F27CEBB2529F1CC8E3F
+Taşınabilir ZIP SHA-256: 2A3C27713050BABBA91975A2DADD558CBA56C4023D893D4D08DD209DAA5458D5
+
+Kurulum sihirbazı ana dağıtımdır. ZIP, Node.js PATH üzerinde olan kullanıcılar için taşınabilir alternatiftir.
