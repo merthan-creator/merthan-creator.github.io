@@ -1,0 +1,10 @@
+/update-manifest.json
+  Content-Type: application/json; charset=utf-8
+  Cache-Control: no-store, no-cache, must-revalidate
+
+/downloads/SHA256SUMS.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: no-store, no-cache, must-revalidate
+
+/downloads/*
+  Cache-Control: public, max-age=3600, must-revalidate
