@@ -1,7 +1,9 @@
-﻿{
-    "windowsVersion":  "0.4.0",
-    "windowsUrl":  "https://remoteon.pages.dev/downloads/RemoteON-Windows-0.4.0-portable-updater.zip",
-    "windowsSha256":  "B49F26D1A71A07E2FC0AB2F85BD54D5D8F1D05E37590556848EAA93B667EB331",
-    "androidVersion":  "0.2.5",
-    "notes":  "RemoteON 0.4.0 WPF Liquid Glass arayüzü; işlevsel bağlantı, dosya aktarımı, ekran paylaşımı ve 7 renk teması içerir."
+{
+    "windowsVersion": "0.4.2",
+    "windowsUrl": "https://remoteon.pages.dev/downloads/RemoteON-Windows-0.4.2-portable.zip",
+    "windowsSha256": "7581989D74BDB306DC90955F059B9B0C1657FD7084130BF2770408DB26E36295",
+    "androidVersion": "0.2.6",
+    "androidUrl": "https://remoteon.pages.dev/downloads/RemoteON-for-Android-0.2.6-release-signed.apk",
+    "androidSha256": "458FA5652ACA155F1C21A9A1790103A830E9CE47E734189525E980D4A8724C45",
+    "notes": "RemoteON for PC 0.4.2 Liquid Glass ve RemoteON for Android 0.2.6 buzlu cam temaları, QR eşleştirme, Wi-Fi/Ethernet ve Tailscale bağlantı desteği."
 }

@@ -1,5 +1,5 @@
 (() => {
-  const fullHash = '04472AA696A53B5927175283A120F5C275909EF5189106F9376A7316A745A8BD';
+  const fullHash = '458FA5652ACA155F1C21A9A1790103A830E9CE47E734189525E980D4A8724C45';
   const copyButton = document.querySelector('#copy-hash');
   const year = document.querySelector('#current-year');
   const statusLive = document.querySelector('#status-live');
