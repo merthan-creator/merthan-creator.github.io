@@ -1,9 +1,9 @@
 {
   "windowsVersion": "0.4.2",
-  "windowsUrl": "https://remoteon.pages.dev/downloads/RemoteON-Windows-0.4.2-portable.zip",
-  "windowsSha256": "E3C1B557805AD486B164315732FE90681E59BDA36D065C8BE8D23CE7009A0B35",
+  "windowsUrl": "https://merthan-creator.github.io/downloads/RemoteON-Windows-0.4.2-portable.zip",
+  "windowsSha256": "7EDE47F84F220500C7E271A90A31A631522019425371ED12FFDCCAAD4B0A3988",
   "androidVersion": "0.2.6",
-  "androidUrl": "https://remoteon.pages.dev/downloads/RemoteON-for-Android-0.2.6-release-signed.apk",
+  "androidUrl": "https://merthan-creator.github.io/downloads/RemoteON-for-Android-0.2.6-release-signed.apk",
   "androidSha256": "458FA5652ACA155F1C21A9A1790103A830E9CE47E734189525E980D4A8724C45",
   "notes": "RemoteON Windows 0.4.2 LiquidGlass; büyük Android canlı ekran paneli, DeviceControlBridge, QR eşleştirme, Wi-Fi/Ethernet ve Tailscale bağlantısı. Android 0.2.6."
 }
