@@ -1,9 +1,9 @@
 ﻿{
     "windowsVersion":  "0.4.2",
     "windowsUrl":  "https://merthan-creator.github.io/downloads/RemoteON-Windows-0.4.2-portable.zip",
-    "windowsSha256":  "816C193D8D3A4757D52DCD71F60ED1EB8CB35B931674A6FC3193449F524AE535",
+    "windowsSha256":  "A3C52F5B7F9C88ACD36D2DD7A838A3BE2CA28FC41F1D56C25BA8EB74AF1536C2",
     "androidVersion":  "0.2.6",
     "androidUrl":  "https://merthan-creator.github.io/downloads/RemoteON-for-Android-0.2.6-release-signed.apk",
     "androidSha256":  "458FA5652ACA155F1C21A9A1790103A830E9CE47E734189525E980D4A8724C45",
-    "notes":  "RemoteON Windows 0.4.2 LiquidGlass; bağlantı, QR eşleştirme, dosya aktarımı, ekran paylaşımı ve Android canlı ekran butonları etkin."
+    "notes":  "RemoteON Windows 0.4.2 LiquidGlass; gerçek Ayarlar penceresi, üç tema, QR adresi/pairing kodu/TLS pin bilgileri, dosya aktarımı ve ekran paylaşımı."
 }
